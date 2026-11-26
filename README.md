@@ -22,10 +22,7 @@
 
 ### 🛠️ Technologies & Tools
 
-- **Programming:** Java, Python, C++
+- **Programming:** Java, Python
 - **Tools:** Git, GitHub, NetBeans
-- **Other Interests:** Software Development, Game Development and Artificial Intelligence.
+- **Other Interests:** Software Development and Artificial Intelligence.
 
-### 📫 Let's Connect!
-
-- GitHub: [@sijewif](https://github.com/sijewif)
