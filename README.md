@@ -12,6 +12,14 @@
 - 🌱 Always learning new technologies and improving my skills.
 - 🔍 Interested in building innovative solutions and exploring the world of technology.
 
+
+## Follow Me
+
+[![Gmail](https://img.shields.io/badge/Gmail-liopatercervantes%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:liopatercervantes@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-lionelpx-181717?style=flat&logo=github&logoColor=white)](https://github.com/lionelpx)
+[![X](https://img.shields.io/badge/X-@Yosoy__idk-000000?style=flat&logo=x&logoColor=white)](https://x.com/Yosoy_idk)
+
+
 ### 🛠️ Technologies & Tools
 
 - **Programming:** Java, Python, C++
